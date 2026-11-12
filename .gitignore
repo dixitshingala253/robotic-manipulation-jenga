@@ -1,19 +1,19 @@
-# Python temporary files
+# Python cache
 __pycache__/
 *.py[cod]
 
-# Virtual environments
-venv/
+# Python virtual environments
 .venv/
+venv/
 
-# Calibration image datasets
-calibration/*/flat_new/
+# IDE settings
+.vscode/
+
+# Operating system files
+.DS_Store
 
 # Temporary files
 *.log
-.DS_Store
-# Raw calibration images
-calibration/**/*.jpg
 
-# Four-camera raw calibration images
-calibration/four_camera_pairs/
+# Keep calibration datasets and images tracked.
+# Do not ignore calibration image folders.

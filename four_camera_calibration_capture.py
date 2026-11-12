@@ -7,7 +7,7 @@ import os
 serial_numbers = [44264443, 45762804]
 
 # Folder for captured calibration images
-save_folder = "calibration/four_camera_pairs"
+save_folder = "calibration/camera_swapped_pairs"
 os.makedirs(save_folder, exist_ok=True)
 
 cameras = []

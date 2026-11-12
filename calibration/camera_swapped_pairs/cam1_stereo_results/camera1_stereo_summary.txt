@@ -1,0 +1,11 @@
+CAMERA 1 SWAPPED STEREO CALIBRATION
+
+Stereo pairs: 10
+Image size: (1920, 1200)
+LEFT intrinsic RMS: 0.24695781892638405
+RIGHT intrinsic RMS: 0.22775437786140487
+Stereo RMS: 0.2523966834419458
+Translation (metres): [-0.12085833 -0.01730719  0.03429867]
+Translation (mm): [-120.85833121  -17.30718907   34.29867067]
+Calculated baseline (mm): 126.81748233851128
+Official comparison value: 120 mm

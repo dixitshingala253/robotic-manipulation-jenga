@@ -1,0 +1,9 @@
+CAMERA 1 PER-PAIR BASELINE ANALYSIS
+
+Successful pairs: 10
+Mean baseline: 126.7771 mm
+Median baseline: 126.5787 mm
+Standard deviation: 0.6093 mm
+Minimum: 126.1422 mm
+Maximum: 127.8045 mm
+Official baseline: 120.0000 mm

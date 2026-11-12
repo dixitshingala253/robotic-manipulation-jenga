@@ -1,0 +1,39 @@
+CAMERA 1 ORIGINAL 20-PAIR STEREO CALIBRATION
+============================================
+
+Usable pairs: 20
+Image size: (1920, 1200)
+
+LEFT intrinsic RMS: 0.22626464
+RIGHT intrinsic RMS: 0.20831488
+Stereo RMS: 0.22778001
+
+LEFT camera matrix:
+[[1.58564757e+03 0.00000000e+00 9.29831868e+02]
+ [0.00000000e+00 2.05697718e+03 6.23647552e+02]
+ [0.00000000e+00 0.00000000e+00 1.00000000e+00]]
+
+RIGHT camera matrix:
+[[1.40188590e+03 0.00000000e+00 9.49789631e+02]
+ [0.00000000e+00 1.66512077e+03 6.06855997e+02]
+ [0.00000000e+00 0.00000000e+00 1.00000000e+00]]
+
+Rotation LEFT to RIGHT:
+[[ 0.99994191  0.00227788 -0.01053551]
+ [-0.00331708  0.99501222 -0.09969799]
+ [ 0.01025586  0.09972714  0.99496197]]
+
+Translation in metres:
+[[-0.12276517]
+ [ 0.13081696]
+ [-0.13126511]]
+
+Translation in millimetres:
+[[-122.76516734]
+ [ 130.81695848]
+ [-131.26511154]]
+
+Calculated baseline: 222.294607 mm
+Official baseline: 120.000000 mm
+Difference: 102.294607 mm
+Difference percentage: 85.2455%

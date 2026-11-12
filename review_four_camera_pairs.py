@@ -8,8 +8,8 @@ COLS = 18
 SQUARE_SIZE = 0.021
 MARKER_SIZE = 0.015
 
-IMAGE_DIR = "calibration/four_camera_pairs"
-REPORT = "calibration/four_camera_review.csv"
+IMAGE_DIR = "calibration/original_camera_position_pairs"
+REPORT = "calibration/original_camera_position_review.csv"
 
 dictionary = cv2.aruco.Dictionary_get(
     cv2.aruco.DICT_4X4_100
