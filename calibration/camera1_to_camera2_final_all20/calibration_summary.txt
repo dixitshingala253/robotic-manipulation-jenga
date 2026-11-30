@@ -1,0 +1,12 @@
+FINAL CAMERA 1 TO CAMERA 2 CALIBRATION
+OpenCV version: 5.0.0
+Image size: (1920, 1200)
+Image pairs: 20
+Stereo RMS: 0.29127000671447684
+Translation (mm): [ 326.22638744 -205.30019564 -131.90809719]
+Translation distance (mm): 407.3960877293539
+Transformation:
+[[ 0.0909459   0.92674017 -0.36452914  0.32622639]
+ [-0.7537785   0.30327662  0.58295906 -0.2053002 ]
+ [ 0.65080475  0.22175649  0.72613858 -0.1319081 ]
+ [ 0.          0.          0.          1.        ]]

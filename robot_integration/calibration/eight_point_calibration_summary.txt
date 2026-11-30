@@ -1,0 +1,24 @@
+EIGHT-POINT CAMERA 1 TO FRANKA BASE CALIBRATION
+
+Transformation: p_base = R @ p_camera + t
+
+Rotation matrix R:
+[[-0.110842207  0.467171787 -0.877191271]
+ [ 0.993336692  0.024045962 -0.112712061]
+ [-0.031562987 -0.883839529 -0.466724185]]
+
+Translation vector t (metres):
+[0.801147715 0.010206835 0.269513237]
+
+Homogeneous transformation matrix T:
+[[-0.110842207  0.467171787 -0.877191271  0.801147715]
+ [ 0.993336692  0.024045962 -0.112712061  0.010206835]
+ [-0.031562987 -0.883839529 -0.466724185  0.269513237]
+ [ 0.           0.           0.           1.         ]]
+
+RMS fitting error: 4.5546 mm
+Mean fitting error: 3.9920 mm
+Maximum fitting error: 8.0014 mm
+
+WARNING: These are fitting errors on the same eight points.
+Independent validation is still required.

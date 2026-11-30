@@ -1,0 +1,10 @@
+CAMERA 2 DEPTH VALIDATION
+Camera serial: 45762804
+Reference distance (m): 0.28
+Number of samples: 30
+Mean XYZ (m): [ 0.05036398 -0.03436183  0.28789932]
+Median XYZ (m): [ 0.05036815 -0.03436613  0.2879265 ]
+XYZ standard deviation (m): [1.3629064e-05 1.0721609e-05 8.2922961e-05]
+Median measured depth (m): 0.28792649507522583
+Depth standard deviation (mm): 0.08292294293642044
+Depth error (mm): 7.9264936447143555

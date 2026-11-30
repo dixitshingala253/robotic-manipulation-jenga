@@ -1,0 +1,12 @@
+CAMERA 1 RECTIFIED FACTORY STEREO CALIBRATION
+
+OpenCV version: 5.0.0
+Image size: (1920, 1200)
+Successful stereo pairs: 10
+Intrinsics: ZED factory rectified values
+Distortion: zero
+Stereo RMS: 0.270505007305149
+Translation (mm): [-120.49035364    0.16686792    0.25664175]
+Calculated baseline (mm): 120.4907425053046
+Factory baseline (mm): 120.23204
+Difference (mm): 0.2587025053045977

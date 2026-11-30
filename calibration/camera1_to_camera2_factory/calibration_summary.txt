@@ -1,0 +1,11 @@
+CAMERA 1 TO CAMERA 2 FACTORY-INTRINSICS CALIBRATION
+
+OpenCV version: 5.0.0
+Image size: (1920, 1200)
+Successful pairs: 20
+Combined validation RMSE: 2.002545111668434
+Transformation (Camera 1 LEFT -> Camera 2 LEFT):
+[[ 0.09117603  0.92692364 -0.3640048   0.32427817]
+ [-0.75418146  0.30297125  0.58259656 -0.20496284]
+ [ 0.65030551  0.22140683  0.72669234 -0.1324289 ]
+ [ 0.          0.          0.          1.        ]]
